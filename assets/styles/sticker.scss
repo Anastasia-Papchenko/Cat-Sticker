@@ -1,0 +1,38 @@
+@use "./variables" as *;
+@use "./mixins" as *;
+
+.page { padding: 24px; }
+
+.page__header { 
+  max-width: 880px; 
+  margin: 24px auto 24px; 
+
+   &__link {
+    display: inline-flex;  
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+    font-weight: 600;
+    background: #BE1730;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 14px;
+    text-decoration: none;
+    }
+}
+
+.content_cat {
+  @include container();
+  display: grid;
+  gap: 24px;
+  margin: 0 auto 120px;
+}
+
+.block_cat {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+  padding: 18px 20px;
+
+  h2 { margin: 0 0 6px 0; }
+}

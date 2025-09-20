@@ -1,0 +1,58 @@
+@use "@/assets/styles/variables" as *;
+
+.app-header {
+  height: $header-h;               
+//   border-bottom: 1px solid $color-border;
+  box-sizing: border-box;
+
+  &__row {
+    height: 100%;
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    gap: 20px;
+  }
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    color: $color-text;
+    text-decoration: none;
+  }
+
+  &__logo { 
+    height: 3vw; 
+    width: auto; 
+    display: block; 
+
+}
+
+  &__title { letter-spacing: .2px; }
+
+  &__nav {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+
+  &__link {
+    display: inline-flex; 
+    align-items: center; 
+    height: 36px; 
+    padding: 0 12px;
+    border: 1px solid transparent; 
+    border-radius: 10px;
+    &:hover { 
+        border-color: $color-border; 
+        text-decoration: none;
+    }
+    &.router-link-active { 
+        background: $color-red; 
+        color: #fff; 
+        border-color: transparent; 
+    }
+    }
+}
+

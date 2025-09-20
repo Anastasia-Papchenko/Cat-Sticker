@@ -1,0 +1,25 @@
+@use "@/assets/styles/variables" as *;
+
+.home {
+  width: 100%;
+  min-height: calc(100vh - #{$header-h});
+
+  display: flex;
+  align-items: center;    
+  justify-content: center; 
+
+  &__link {
+    display: inline-flex;   
+    align-items: center;
+    gap: 8px;
+
+    font-size: 20px;
+    font-weight: 600;
+    background: #BE1730;
+    color: #fff;
+    padding: 14px 18px;
+    border-radius: 14px;
+    text-decoration: none;
+  }
+}
+
